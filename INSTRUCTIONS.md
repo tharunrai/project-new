@@ -64,26 +64,27 @@ https://challengers.sahyadri.edu.in
 
 
 ## Contribution Guidelines
-1. Fork the repository to your account
-2. Go to the folder 
+1. This is the beta branch - Please PR to this branch only
+2. Fork the repository to your account
+3. Go to the folder 
 ```
 cd Challengers-Revamped-Website
 ```
-3. Install All Dependencies
+4. Install All Dependencies
 ```
 npm install
 ```
-4. Run the local development server
+5. Run the local development server
 ```
 npm run dev
 ```
-5. Open the website in the browser via
+6. Open the website in the browser via
 ```
 http://localhost:3000
 ```
-6. Add changes to the project,check for existing changes in main branch keep your code updated with main branch
-7. Create a PR with the proper feature name and changes to the beta branch
-8. Your PR will be checked and merged to main within 24-36 hours
+7. Add changes to the project,check for existing changes in main branch keep your code updated with main branch
+8. Create a PR with the proper feature name and changes to the beta branch
+9. Your PR will be checked and merged to main within 24-36 hours
 
 ### Thank You
 
