@@ -38,8 +38,7 @@ export default function Home() {
               src="/assets/images/bot-arm.png" 
               alt="" 
               fill
-              className="object-cover"
-              style={{ height: '124.56%' }}
+              className="object-cover object-top"
             />
           </div>
         </div>
@@ -49,8 +48,7 @@ export default function Home() {
               src="/assets/images/bot-arm.png" 
               alt="" 
               fill
-              className="object-cover"
-              style={{ height: '124.56%' }}
+              className="object-cover object-top"
             />
           </div>
         </div>
