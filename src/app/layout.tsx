@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Inter, Outfit } from "next/font/google";
+import { Inter, Outfit, Permanent_Marker } from "next/font/google";
+
 import "./globals.css";
 import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
@@ -16,6 +17,15 @@ const outfit = Outfit({
   weight: ["400", "500", "600", "700", "800"],
 });
 
+const marker = Permanent_Marker({
+  variable: "--font-marker",
+  subsets: ["latin"],
+  weight: "400",
+});
+
+
+
+
 export const metadata: Metadata = {
   title: "Team Challengers | Sahyadri College of Engineering",
   description: "Official Website of Team Challengers - Robotics and Innovation Team at Sahyadri College of Engineering, Adyar, Mangalore",
@@ -30,8 +40,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} ${outfit.variable} antialiased min-h-screen flex flex-col`}
-      >
+       className={`${inter.variable} ${outfit.variable} ${marker.variable} antialiased min-h-screen flex flex-col`}>
+
         <Header />
         <main className="flex-1">
           {children}
