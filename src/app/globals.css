@@ -123,6 +123,7 @@
     @apply bg-background text-foreground;
   }
 }
+
 /* .perspective {
   perspective: 1200px;
 } */
@@ -145,3 +146,4 @@
   transform: rotateY(180deg);
 }
  }
+
