@@ -102,193 +102,6 @@
 //     </div>
 //   );
 // }
-// import Image from "next/image";
-// import { Linkedin, Instagram, Github } from "lucide-react";
-
-// interface FlipTeamCardProps {
-//   name: string;
-//   role: string;
-//   image: string;
-//   linkedinUrl?: string;
-//   instagramUrl?: string;
-//   githubUrl?: string;
-// }
-
-// export function FlipTeamCard({
-//   name,
-//   role,
-//   image,
-//   linkedinUrl = "#",
-//   instagramUrl = "#",
-//   githubUrl = "#",
-// }: FlipTeamCardProps) {
-//   return (
-//     <div className="perspective-1000 w-[250px] h-[350px]">
-//       <div className="relative w-full h-full transition-transform duration-500 transform-style-3d group-hover:rotate-y-180
-// ">
-
-//         {/* FRONT SIDE */}
-//         <div className="absolute w-full h-full backface-hidden bg-white border border-blue-600 rounded-xl shadow-lg flex flex-col items-center justify-center p-6">
-
-//           {/* ===== CHANGED PART 1: IMAGE CONTAINER CENTERED ===== */}
-//           <div className="w-[160px] h-[160px] bg-white rounded-full flex items-center justify-center shadow-md mb-6">
-//             <div className="relative w-[140px] h-[140px] rounded-full overflow-hidden border">
-//               <Image
-//                 src={image}
-//                 alt={name}
-//                 fill
-//                 className="object-cover"
-//               />
-//             </div>
-//           </div>
-//           {/* ================================================ */}
-
-//           {/* ===== CHANGED PART 2: NAME & ROLE ALWAYS VISIBLE ===== */}
-//           <h2 className="text-xl font-bold text-blue-700 text-center">
-//             {name}
-//           </h2>
-
-//           <p className="text-gray-500 text-sm text-center">
-//             {role}
-//           </p>
-//           {/* ====================================================== */}
-
-//         </div>
-
-//         {/* BACK SIDE */}
-//         <div className="absolute w-full h-full backface-hidden rotate-y-180 bg-blue-700 text-white rounded-xl shadow-lg flex flex-col items-center justify-center p-6">
-
-//           <h2 className="text-xl font-bold mb-2">{name}</h2>
-//           <p className="text-sm mb-6">{role}</p>
-
-//           {/* ===== CHANGED PART 3: ADDED SOCIAL MEDIA LINKS ON BACK ===== */}
-//           <div className="flex gap-6">
-//             <a
-//               href={linkedinUrl}
-//               target="_blank"
-//               className="hover:scale-110 transition"
-//             >
-//               <Linkedin size={28} />
-//             </a>
-
-//             <a
-//               href={instagramUrl}
-//               target="_blank"
-//               className="hover:scale-110 transition"
-//             >
-//               <Instagram size={28} />
-//             </a>
-
-//             <a
-//               href={githubUrl}
-//               target="_blank"
-//               className="hover:scale-110 transition"
-//             >
-//               <Github size={28} />
-//             </a>
-//           </div>
-//           {/* ============================================================ */}
-
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
-//---------------------------------------------------------------------------------------------------------
-// import Image from "next/image";
-// import { Linkedin, Instagram, Github } from "lucide-react";
-
-// interface FlipTeamCardProps {
-//   name: string;
-//   role: string;
-//   image: string;
-//   linkedinUrl?: string;
-//   instagramUrl?: string;
-//   githubUrl?: string;
-// }
-
-// export function FlipTeamCard({
-//   name,
-//   role,
-//   image,
-//   linkedinUrl = "#",
-//   instagramUrl = "#",
-//   githubUrl = "#",
-// }: FlipTeamCardProps) {
-//   return (
-//     <div className="w-[250px] h-[350px]">
-
-//       {/* ===== MAIN CARD CONTAINER ===== */}
-//       <div className="relative w-full h-full bg-white border border-blue-600 rounded-xl shadow-lg flex flex-col items-center p-6">
-
-//         {/* ===== CHANGED PART 1: FLIP AREA LIMITED ONLY TO IMAGE ===== */}
-//         <div className="perspective-1000 w-[180px] h-[180px] mb-6 group">
-//           <div className="relative w-full h-full transition-transform duration-500 transform-style-3d group-hover:rotate-y-180">
-
-//             {/* -------- FRONT OF IMAGE -------- */}
-//             <div className="absolute w-full h-full backface-hidden">
-
-//               {/* ===== CHANGED PART 2: CENTERED IMAGE WITH WHITE SPACE ===== */}
-//               <div className="w-full h-full bg-white rounded-full flex items-center justify-center shadow-md">
-//                 <div className="relative w-[150px] h-[150px] rounded-full overflow-hidden border">
-//                   <Image
-//                     src={image}
-//                     alt={name}
-//                     fill
-//                     className="object-cover"
-//                   />
-//                 </div>
-//               </div>
-//             </div>
-
-//             {/* -------- BACK OF IMAGE (SOCIAL LINKS) -------- */}
-//             <div className="absolute w-full h-full backface-hidden rotate-y-180 bg-blue-700 text-white rounded-full flex flex-col items-center justify-center">
-
-//               {/* ===== CHANGED PART 3: SOCIAL MEDIA ON BACKSIDE ===== */}
-//               <div className="flex gap-4">
-//                 <a
-//                   href={linkedinUrl}
-//                   target="_blank"
-//                   className="hover:scale-110 transition"
-//                 >
-//                   <Linkedin size={24} />
-//                 </a>
-
-//                 <a
-//                   href={instagramUrl}
-//                   target="_blank"
-//                   className="hover:scale-110 transition"
-//                 >
-//                   <Instagram size={24} />
-//                 </a>
-
-//                 <a
-//                   href={githubUrl}
-//                   target="_blank"
-//                   className="hover:scale-110 transition"
-//                 >
-//                   <Github size={24} />
-//                 </a>
-//               </div>
-//             </div>
-
-//           </div>
-//         </div>
-
-//         {/* ===== CHANGED PART 4: NAME & ROLE OUTSIDE FLIP AREA ===== */}
-//         <h2 className="text-xl font-bold text-blue-700 text-center">
-//           {name}
-//         </h2>
-
-//         <p className="text-gray-500 text-sm text-center">
-//           {role}
-//         </p>
-
-//       </div>
-//     </div>
-//   );
-// }
-//-------------------------------------------------------------------------
 import Image from "next/image";
 import { Linkedin, Instagram, Github } from "lucide-react";
 
@@ -312,18 +125,20 @@ export function FlipTeamCard({
   return (
     <div className="w-[260px] h-[380px]">
 
-      {/* Main Card Container */}
-      <div className="relative w-full h-full bg-white border border-blue-600 rounded-xl shadow-lg flex flex-col items-center p-5">
+      {/* White Card Container */}
+      <div className="w-full h-full bg-white border border-blue-600 rounded-xl shadow-lg flex flex-col items-center p-5">
 
-        {/* ===== FLIP IMAGE SECTION ===== */}
+        {/* IMAGE FLIP AREA */}
         <div className="w-[220px] h-[240px] mb-4">
 
-        <div className="perspective-1000 w-full h-full group">
-  <div className="relative w-full h-full transition-transform duration-500 transform-style-3d group-hover:rotate-y-180">
+          {/* hover trigger stays here */}
+          <div className="perspective-1000 w-full h-full group">
 
-              {/* FRONT SIDE – IMAGE */}
+            {/* rotating element */}
+            <div className="relative w-full h-full transition-transform duration-500 transform-style-3d group-hover:rotate-y-180">
+
+              {/* FRONT SIDE */}
               <div className="absolute w-full h-full backface-hidden">
-
                 <div className="w-full h-full bg-white rounded-lg flex items-center justify-center shadow-md">
                   <div className="relative w-[200px] h-[220px] overflow-hidden rounded-md border">
                     <Image
@@ -334,10 +149,9 @@ export function FlipTeamCard({
                     />
                   </div>
                 </div>
-
               </div>
 
-              {/* BACK SIDE – SOCIAL MEDIA DETAILS */}
+              {/* BACK SIDE */}
               <div className="absolute w-full h-full backface-hidden rotate-y-180 bg-blue-700 text-white rounded-lg flex flex-col items-center justify-center">
 
                 <h3 className="text-lg font-semibold mb-4">
@@ -345,39 +159,24 @@ export function FlipTeamCard({
                 </h3>
 
                 <div className="flex gap-6">
-                  <a
-                    href={linkedinUrl}
-                    target="_blank"
-                    className="hover:scale-110 transition"
-                  >
-                    <Linkedin size={30} />
+                  <a href={linkedinUrl} target="_blank" className="hover:scale-110 transition">
+                    <Linkedin size={30} className="text-white" />
                   </a>
-
-                  <a
-                    href={instagramUrl}
-                    target="_blank"
-                    className="hover:scale-110 transition"
-                  >
-                    <Instagram size={30} />
+                  <a href={instagramUrl} target="_blank" className="hover:scale-110 transition">
+                    <Instagram size={30} className="text-white" />
                   </a>
-
-                  <a
-                    href={githubUrl}
-                    target="_blank"
-                    className="hover:scale-110 transition"
-                  >
-                    <Github size={30} />
+                  <a href={githubUrl} target="_blank" className="hover:scale-110 transition">
+                    <Github size={30} className="text-white" />
                   </a>
                 </div>
 
               </div>
 
             </div>
-
           </div>
         </div>
 
-        {/* ===== NAME & ROLE (ALWAYS VISIBLE) ===== */}
+        {/* NAME & ROLE (always visible) */}
         <h2 className="text-xl font-bold text-blue-700 text-center">
           {name}
         </h2>
