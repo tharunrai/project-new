@@ -124,18 +124,26 @@
   }
 }
 
-
-/* Achievement Carousel Animation */
-
-@keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+/* .perspective {
+  perspective: 1200px;
+} */
+ @layer utilities{
+.perspective-1000 {
+  perspective: 1000px;
+}
+/* .preserve-3d {
+    transform-style: preserve-3d;
+  } */
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  
 }
 
-.animate-scroll {
-  animation: scroll 25s linear infinite;
+.rotate-y-180 {
+  transform: rotateY(180deg);
 }
+ }
+
