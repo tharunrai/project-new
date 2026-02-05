@@ -1,3 +1,4 @@
+import ImageSlider from "@/components/common/gallery"
 export default function Gallery() {
   return (
     <div className="min-h-screen bg-white py-24">
@@ -9,6 +10,7 @@ export default function Gallery() {
           A visual journey through our memories
         </p>
         {/* Gallery content will be added here */}
+        <ImageSlider/>
       </div>
     </div>
   );
